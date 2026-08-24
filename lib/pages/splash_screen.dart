@@ -1,7 +1,8 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_create_project/pages/on_board.dart';
+import 'package:flutter_create_project/pages/OnBoarding%20Screen/on_board.dart';
+import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -34,8 +35,9 @@ class _SplashScreenState extends State<SplashScreen> {
             child: Text(
               'Luxeyline',
               style: TextStyle(
-                fontSize: 40,
+                fontSize: 40.sp,
                 fontWeight: FontWeight.w600,
+                fontFamily: 'Playfair SemiBold',
                 color: Color(0xffFFFFFF),
               ),
             ),
