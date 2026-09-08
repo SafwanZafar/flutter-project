@@ -20,8 +20,32 @@ class MyApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         title: 'Flutter Demo',
         theme: ThemeData(
-          // This is the theme of your application.
           primaryColor: Color(0xff108244),
+          elevatedButtonTheme: ElevatedButtonThemeData(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: Color(0xff108244),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(12),
+              ),
+            ),
+          ),
+          textTheme: TextTheme(
+            titleLarge: TextStyle(
+              fontWeight: FontWeight.w700,
+              fontSize: 20.sp,
+              color: Color(0xff0D0D12),
+            ),
+            titleMedium: TextStyle(
+              fontWeight: FontWeight.w600,
+              fontSize: 16.sp,
+              color: Color(0xffffffff),
+            ),
+            titleSmall: TextStyle(
+              fontSize: 14.sp,
+              fontWeight: FontWeight.w400,
+              color: Color(0xff818898),
+            ),
+          ),
         ),
         home: SplashScreen(),
       ),

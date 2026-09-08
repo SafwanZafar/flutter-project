@@ -1,8 +1,9 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_create_project/pages/OnBoarding%20Screen/on_board.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
+
+import '../OnBoarding Screen/on_board.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
