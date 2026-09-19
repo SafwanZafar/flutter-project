@@ -1,5 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_create_project/pages/splash_screen.dart';
+import 'package:flutter_create_project/Authentication/create_new_password.dart';
+import 'package:flutter_create_project/Authentication/forgot_password.dart';
+import 'package:flutter_create_project/Authentication/sign_in.dart';
+import 'package:flutter_create_project/Authentication/sign_up.dart';
+import 'package:flutter_create_project/Authentication/verfication_code.dart';
+import 'package:flutter_create_project/pages/OnBoarding%20Screen/get_started.dart';
+import 'package:flutter_create_project/pages/OnBoarding%20Screen/on_board.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 
 void main() {
@@ -20,9 +26,13 @@ class MyApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         title: 'Flutter Demo',
         theme: ThemeData(
+          fontFamily: 'Playfair SemiBold',
           primaryColor: Color(0xff108244),
           elevatedButtonTheme: ElevatedButtonThemeData(
             style: ElevatedButton.styleFrom(
+              minimumSize: Size.zero,
+              fixedSize: Size(327.w, 52.h),
+              padding: EdgeInsets.zero,
               backgroundColor: Color(0xff108244),
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(12),
@@ -47,7 +57,15 @@ class MyApp extends StatelessWidget {
             ),
           ),
         ),
-        home: SplashScreen(),
+        home: SignIn(),
+        // initialRoute: '/SignIn',
+        // routes: {
+        //   '/SignIn':(context)=>SignIn(),
+        //   '/SignUp':(context) => SignUp(),
+        //   '/forgotPassword':(context)=>ForgotPassword(),
+        //   '/VerficationCode':(context)=>VerficationCode(),
+        //    '/CreateNewPassword':(context)=>CreateNewPassword()
+        // },
       ),
     );
   }
